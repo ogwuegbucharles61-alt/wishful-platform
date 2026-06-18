@@ -1,0 +1,133 @@
+/* admin/css/dashboard-style.css */
+
+/* Main Card Container */
+.dashboard-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* Header Adjustments */
+.header-title {
+    letter-spacing: -0.5px;
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    color: #1a1a1a;
+}
+
+.live-badge {
+    font-size: 0.65rem;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.audit-btn {
+    border-radius: 10px;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.audit-btn:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-1px);
+}
+
+/* Table Header Design */
+.bg-light-header {
+    background-color: #f9fafb !important;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.bg-light-header th {
+    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    padding: 1rem !important;
+}
+
+/* Soft UI Colors - Updated to match brand blue */
+.bg-soft-primary { background-color: #f0f5ff !important; }
+.text-primary { color: #155BD5 !important; }
+.bg-soft-success { background-color: #ecfdf5 !important; }
+.text-success { color: #10b981 !important; }
+
+/* Row Polish */
+.avatar-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 1.25rem;
+}
+
+.donation-row {
+    transition: all 0.2s ease-in-out;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.donation-row:hover {
+    background-color: #f8fafc;
+}
+
+.donation-row:last-child {
+    border-bottom: none;
+}
+
+/* Typography */
+.fs-6 {
+    font-size: 1.1rem !important;
+}
+
+.text-dark.fw-bold {
+    color: #1e293b !important;
+}
+
+/* Table Responsive Scrollbar */
+.table-responsive::-webkit-scrollbar {
+    height: 5px;
+}
+.table-responsive::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+/* Professional Sidebar Polish */
+.sidebar {
+    background: #ffffff !important;
+    border-right: 1px solid #f1f5f9;
+}
+
+.custom-sidebar .nav-link {
+    margin: 5px 15px;
+    border-radius: 10px;
+    padding: 10px 15px !important;
+    font-weight: 500;
+    color: #64748b !important;
+    transition: all 0.3s ease;
+}
+
+.custom-sidebar .nav-link:hover {
+    background: #f8fafc;
+    color: #155BD5 !important;
+}
+
+.custom-sidebar .nav-link.active {
+    background: #155BD5 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(21, 91, 213, 0.25);
+}
+
+.custom-sidebar .nav-link i {
+    font-size: 1.1rem;
+}
+
+/* Dropdown styling */
+.dropdown-item {
+    padding: 8px 20px !important;
+    border-radius: 8px;
+    margin-left: 10px;
+    font-size: 0.85rem !important;
+    color: #64748b !important;
+}
+
+.dropdown-item:hover {
+    background-color: #f1f5f9 !important;
+    color: #155BD5 !important;
+}

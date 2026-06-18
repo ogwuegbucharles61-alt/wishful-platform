@@ -1,0 +1,58 @@
+/* Smooth Mobile Dropdown Animation */
+.navbar-collapse.show {
+    animation: slideInDown 0.4s ease forwards;
+}
+
+@keyframes slideInDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sidebar Styling */
+#wishfulSidebar {
+    position: fixed;
+    top: 0;
+    right: -400px; /* Hidden by default */
+    width: 350px;
+    height: 100vh;
+    background: #050505;
+    border-left: 1px solid rgba(104, 1, 8, 0.4);
+    z-index: 9999;
+    transition: 0.5s cubic-bezier(0.85, 0, 0.15, 1);
+    padding: 50px 40px;
+    box-shadow: -20px 0 50px rgba(0,0,0,0.8);
+}
+
+/* Sidebar Open State */
+#wishfulSidebar.active {
+    right: 0;
+}
+
+/* Overlay Styling */
+#sidebarOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(4px);
+    display: none;
+    z-index: 9998;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+#sidebarOverlay.active {
+    display: block;
+    opacity: 1;
+}
+
+/* Navigation Hover States */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #680108 !important;
+}

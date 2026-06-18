@@ -1,0 +1,154 @@
+/********** Template CSS **********/
+/* * WISHFUL ADMIN - FULL PAGE FIXED 
+ * Synchronized Sidebar & Content Logic
+ */
+
+:root {
+    --primary: #155BD5;
+    --light: #F3F6F9;
+    --dark: #191C24;
+    --soft-blue: #f0f5ff;
+    --soft-green: #ecfdf5;
+    --text-muted: #64748b;
+}
+
+/*** General Reset ***/
+body {
+    overflow-x: hidden;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+/*** Sidebar Styling - Fixed Width at 260px ***/
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 260px;
+    height: 100vh;
+    overflow-y: auto;
+    background: #FFFFFF !important;
+    transition: 0.5s;
+    z-index: 999;
+    border-right: 1px solid #edf2f7;
+}
+
+.sidebar .navbar .navbar-nav .nav-link {
+    padding: 12px 20px !important;
+    margin: 6px 15px !important;
+    color: var(--text-muted) !important;
+    font-weight: 500;
+    border-radius: 12px !important;
+    transition: 0.3s;
+}
+
+.sidebar .navbar .navbar-nav .nav-link:hover,
+.sidebar .navbar .navbar-nav .nav-link.active {
+    color: #FFFFFF !important;
+    background: var(--primary) !important;
+    box-shadow: 0 4px 12px rgba(21, 91, 213, 0.25);
+}
+
+/*** Content Area - The "Full Page" Logic ***/
+.content {
+    margin-left: 260px;
+    width: calc(100% - 260px); /* This forces the page to fill exactly the remaining space */
+    min-height: 100vh;
+    background: #f8fafc;
+    transition: 0.5s;
+    position: relative;
+}
+
+/* Desktop Toggle Logic */
+@media (min-width: 992px) {
+    .sidebar.open {
+        margin-left: -260px;
+    }
+
+    .content.open {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+/* Mobile Toggle Logic */
+@media (max-width: 991.98px) {
+    .sidebar {
+        margin-left: -260px;
+    }
+
+    .sidebar.open {
+        margin-left: 0;
+    }
+
+    .content {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+/*** Dashboard Components ***/
+.dashboard-card {
+    border-radius: 1.25rem;
+    overflow: hidden;
+    background: #ffffff;
+    border: none;
+    margin-bottom: 30px;
+}
+
+.content .navbar {
+    background: #FFFFFF !important;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/*** Tables ***/
+.bg-light-header {
+    background-color: #f9fafb !important;
+}
+
+.bg-light-header th {
+    letter-spacing: 0.05em;
+    font-size: 0.75rem;
+    padding: 1rem !important;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.donation-row td {
+    padding-top: 1.25rem !important;
+    padding-bottom: 1.25rem !important;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.donation-row:hover {
+    background-color: #f8fafc;
+}
+
+/* UI Helpers */
+.bg-soft-primary { background-color: var(--soft-blue) !important; }
+.text-primary { color: var(--primary) !important; }
+.bg-soft-success { background-color: var(--soft-green) !important; }
+.text-success { color: #10b981 !important; }
+
+.avatar-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fix for Search Input within Input Group */
+.input-group .form-control:focus {
+    box-shadow: none;
+    border-color: #dee2e6;
+}

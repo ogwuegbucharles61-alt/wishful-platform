@@ -1,0 +1,7 @@
+admin/config/database.php
+admin/config/db.php
+web/config/db.php
+web/uploads/*
+.DS_Store
+web/test_mail.php
+admin/others/
